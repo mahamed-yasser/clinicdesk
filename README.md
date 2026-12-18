@@ -1,5 +1,7 @@
 # ClinicDesk
 
+[![Tests](https://github.com/mahamed-yasser/clinicdesk/actions/workflows/tests.yml/badge.svg)](https://github.com/mahamed-yasser/clinicdesk/actions/workflows/tests.yml)
+
 Appointment booking and a small back office for clinics and salons. Local demo project. It stores appointment details only (name, phone, service, time), no medical records. All people and phone numbers in the demo data are fictional placeholders (zeros).
 
 ![ClinicDesk screen](docs/showcase-1-schedule.png)
@@ -40,4 +42,4 @@ Passwords hashed with scrypt. Session cookie HttpOnly and SameSite=Strict. Login
 Not security-reviewed. Before real use: serve over HTTPS (the cookie is not marked Secure), put it behind a reverse proxy, add backups, and review privacy rules for storing client phone numbers. Rate limits are in memory and per process. One staff role only, no password reset, no email/SMS reminders, no payments.
 
 ## Tests
-23 unit and HTTP tests (slot rules, overlaps, validation, cancel/move, time zone, services/staff/hours, setup flow, access control, rate limits, concurrency, restart persistence on a file database) plus `docs/e2e.js`, which ran a real server, restarted it and checked bookings, prices and login survived, then used the mobile staff page to move, complete and cancel bookings. Screenshots from that run are in `docs/`.
+26 unit and HTTP tests (slot rules, overlaps, validation, cancel/move, time zone, services/staff/hours, setup flow, access control, rate limits, concurrency, restart persistence on a file database) plus `docs/e2e.js`, which ran a real server, restarted it and checked bookings, prices and login survived, then used the mobile staff page to move, complete and cancel bookings. Screenshots from that run are in `docs/`.
